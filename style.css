@@ -1,3 +1,14 @@
 h1{
     color:rgb(219, 39, 129)
 }
+p {
+    color: aquamarine
+}
+
+.container {
+        width: 600px;
+        background-color: rgb(156, 119, 148);
+        margin: auto;
+        padding: 20px;
+};
+
