@@ -1,14 +1,20 @@
+body {
+    background-color: #eeeeee;
+}
 h1{
     color:rgb(219, 39, 129)
 }
 p {
-    color: aquamarine
+    color:#333333
 }
 
 .container {
         width: 600px;
-        background-color: rgb(156, 119, 148);
-        margin: auto;
+        background-color: #dddddd;
+        padding: 20px;
+        border:3px solid #666666;
+        border-radius: 15px;
+        margin:30px auto;
         padding: 20px;
 };
 
