@@ -2,10 +2,16 @@ body {
     background-color: #eeeeee;
 }
 h1{
-    color:rgb(219, 39, 129)
+    color:rgb(219, 39, 129);
 }
 p {
-    color:#333333
+    color:#333333;
+}
+
+
+
+img{
+    max-width:100%;
 }
 
 .container {
